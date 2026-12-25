@@ -1,0 +1,121 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Each allowed prime slot uses natural primality and oddness, with one included separately and two excluded. The endpoint and zero conventions were checked separately.",
+      "clause": "primality",
+      "conclusion": "This conjecture gives only the necessary membership condition for an index with a unique representation. The witness and identity retain the given meaning.",
+      "definitions": "Each allowed prime slot uses natural primality and oddness, with one included separately and two excluded.",
+      "dependencies": "The exact frozen source, the independent bounded integer replay and the pinned equivalence checks agree on the definitions used here.",
+      "hypotheses": "Each allowed prime slot uses natural primality and oddness, with one included separately and two excluded. Every admissibility restriction is retained.",
+      "nonvacuity": "The independent exact convolution found precisely the eleven specified uniqueness indices throughout the checked range.",
+      "quantifiers": "This conjecture gives only the necessary membership condition for an index with a unique representation. The fragment retains the source quantifier order.",
+      "scope_and_credit": "This conjecture gives only the necessary membership condition for an index with a unique representation. Zhi-Wei Sun's revision nine is the fixed source.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Practical inputs are strictly positive, so zero cannot become a practical number through an empty subset. The endpoint and zero conventions were checked separately.",
+      "clause": "positive",
+      "conclusion": "This conjecture gives only the necessary membership condition for an index with a unique representation. The witness and identity retain the given meaning.",
+      "definitions": "Practical inputs are strictly positive, so zero cannot become a practical number through an empty subset.",
+      "dependencies": "The exact frozen source, the independent bounded integer replay and the pinned equivalence checks agree on the definitions used here.",
+      "hypotheses": "Practical inputs are strictly positive, so zero cannot become a practical number through an empty subset. Every admissibility restriction is retained.",
+      "nonvacuity": "The independent exact convolution found precisely the eleven specified uniqueness indices throughout the checked range.",
+      "quantifiers": "This conjecture gives only the necessary membership condition for an index with a unique representation. The fragment retains the source quantifier order.",
+      "scope_and_credit": "This conjecture gives only the necessary membership condition for an index with a unique representation. Zhi-Wei Sun's revision nine is the fixed source.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Each positive practical input admits a sum of distinct positive divisors at every index up to the input, with the empty sum at zero. The endpoint and zero conventions were checked separately.",
+      "clause": "divisors",
+      "conclusion": "This conjecture gives only the necessary membership condition for an index with a unique representation. The witness and identity retain the given meaning.",
+      "definitions": "Each positive practical input admits a sum of distinct positive divisors at every index up to the input, with the empty sum at zero.",
+      "dependencies": "The exact frozen source, the independent bounded integer replay and the pinned equivalence checks agree on the definitions used here.",
+      "hypotheses": "Each positive practical input admits a sum of distinct positive divisors at every index up to the input, with the empty sum at zero. Every admissibility restriction is retained.",
+      "nonvacuity": "The independent exact convolution found precisely the eleven specified uniqueness indices throughout the checked range.",
+      "quantifiers": "This conjecture gives only the necessary membership condition for an index with a unique representation. The fragment retains the source quantifier order.",
+      "scope_and_credit": "This conjecture gives only the necessary membership condition for an index with a unique representation. Zhi-Wei Sun's revision nine is the fixed source.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The three prime slots are ordered because their expressions have different weights and degrees. The endpoint and zero conventions were checked separately.",
+      "clause": "roles",
+      "conclusion": "This conjecture gives only the necessary membership condition for an index with a unique representation. The witness and identity retain the given meaning.",
+      "definitions": "The three prime slots are ordered because their expressions have different weights and degrees.",
+      "dependencies": "The exact frozen source, the independent bounded integer replay and the pinned equivalence checks agree on the definitions used here.",
+      "hypotheses": "The three prime slots are ordered because their expressions have different weights and degrees. Every admissibility restriction is retained.",
+      "nonvacuity": "The independent exact convolution found precisely the eleven specified uniqueness indices throughout the checked range.",
+      "quantifiers": "This conjecture gives only the necessary membership condition for an index with a unique representation. The fragment retains the source quantifier order.",
+      "scope_and_credit": "This conjecture gives only the necessary membership condition for an index with a unique representation. Zhi-Wei Sun's revision nine is the fixed source.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The variable for the final square is precisely half a positive even practical number, so it is a positive natural. The endpoint and zero conventions were checked separately.",
+      "clause": "half",
+      "conclusion": "This conjecture gives only the necessary membership condition for an index with a unique representation. The witness and identity retain the given meaning.",
+      "definitions": "The variable for the final square is precisely half a positive even practical number, so it is a positive natural.",
+      "dependencies": "The exact frozen source, the independent bounded integer replay and the pinned equivalence checks agree on the definitions used here.",
+      "hypotheses": "The variable for the final square is precisely half a positive even practical number, so it is a positive natural. Every admissibility restriction is retained.",
+      "nonvacuity": "The independent exact convolution found precisely the eleven specified uniqueness indices throughout the checked range.",
+      "quantifiers": "This conjecture gives only the necessary membership condition for an index with a unique representation. The fragment retains the source quantifier order.",
+      "scope_and_credit": "This conjecture gives only the necessary membership condition for an index with a unique representation. Zhi-Wei Sun's revision nine is the fixed source.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The expression preserves the fourth power in the first position and the three distinct square terms with their own factors and divisors. The endpoint and zero conventions were checked separately.",
+      "clause": "identity",
+      "conclusion": "This conjecture gives only the necessary membership condition for an index with a unique representation. The witness and identity retain the given meaning.",
+      "definitions": "The expression preserves the fourth power in the first position and the three distinct square terms with their own factors and divisors.",
+      "dependencies": "The exact frozen source, the independent bounded integer replay and the pinned equivalence checks agree on the definitions used here.",
+      "hypotheses": "The expression preserves the fourth power in the first position and the three distinct square terms with their own factors and divisors. Every admissibility restriction is retained.",
+      "nonvacuity": "The independent exact convolution found precisely the eleven specified uniqueness indices throughout the checked range.",
+      "quantifiers": "This conjecture gives only the necessary membership condition for an index with a unique representation. The fragment retains the source quantifier order.",
+      "scope_and_credit": "This conjecture gives only the necessary membership condition for an index with a unique representation. Zhi-Wei Sun's revision nine is the fixed source.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "An ordered witness tuple must satisfy the full four-slot relation for the indicated positive input. The endpoint and zero conventions were checked separately.",
+      "clause": "exists",
+      "conclusion": "This conjecture gives only the necessary membership condition for an index with a unique representation. The witness and identity retain the given meaning.",
+      "definitions": "An ordered witness tuple must satisfy the full four-slot relation for the indicated positive input.",
+      "dependencies": "The exact frozen source, the independent bounded integer replay and the pinned equivalence checks agree on the definitions used here.",
+      "hypotheses": "An ordered witness tuple must satisfy the full four-slot relation for the indicated positive input. Every admissibility restriction is retained.",
+      "nonvacuity": "The independent exact convolution found precisely the eleven specified uniqueness indices throughout the checked range.",
+      "quantifiers": "This conjecture gives only the necessary membership condition for an index with a unique representation. The fragment retains the source quantifier order.",
+      "scope_and_credit": "This conjecture gives only the necessary membership condition for an index with a unique representation. Zhi-Wei Sun's revision nine is the fixed source.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Uniqueness means one admissible tuple exists and every other admissible tuple equals it, implying membership in the listed set of indices. The endpoint and zero conventions were checked separately.",
+      "clause": "only",
+      "conclusion": "This conjecture gives only the necessary membership condition for an index with a unique representation. The witness and identity retain the given meaning.",
+      "definitions": "Uniqueness means one admissible tuple exists and every other admissible tuple equals it, implying membership in the listed set of indices.",
+      "dependencies": "The exact frozen source, the independent bounded integer replay and the pinned equivalence checks agree on the definitions used here.",
+      "hypotheses": "Uniqueness means one admissible tuple exists and every other admissible tuple equals it, implying membership in the listed set of indices. Every admissibility restriction is retained.",
+      "nonvacuity": "The independent exact convolution found precisely the eleven specified uniqueness indices throughout the checked range.",
+      "quantifiers": "This conjecture gives only the necessary membership condition for an index with a unique representation. The fragment retains the source quantifier order.",
+      "scope_and_credit": "This conjecture gives only the necessary membership condition for an index with a unique representation. Zhi-Wei Sun's revision nine is the fixed source.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The eleven listed candidate indices for unique representation agree with the original comment and the independent bounded replay. The endpoint and zero conventions were checked separately.",
+      "clause": "list",
+      "conclusion": "This conjecture gives only the necessary membership condition for an index with a unique representation. The witness and identity retain the given meaning.",
+      "definitions": "The eleven listed candidate indices for unique representation agree with the original comment and the independent bounded replay.",
+      "dependencies": "The exact frozen source, the independent bounded integer replay and the pinned equivalence checks agree on the definitions used here.",
+      "hypotheses": "The eleven listed candidate indices for unique representation agree with the original comment and the independent bounded replay. Every admissibility restriction is retained.",
+      "nonvacuity": "The independent exact convolution found precisely the eleven specified uniqueness indices throughout the checked range.",
+      "quantifiers": "This conjecture gives only the necessary membership condition for an index with a unique representation. The fragment retains the source quantifier order.",
+      "scope_and_credit": "This conjecture gives only the necessary membership condition for an index with a unique representation. Zhi-Wei Sun's revision nine is the fixed source.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "2afdf0e545ff682b2176a8cec4b684961168c1d99b572e62074b323dfc842e03",
+  "repository": "lean4human/L4H-20261225-071635-1883-SunPrimePracticalUniqueValues",
+  "reviewer_operation": "site-review-Uz6LZGtoEpxRwsSqHb32L_zKXXAtkTRlEPA5-Bb9dAw",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "This conjecture gives only the necessary membership condition for an index with a unique representation. The independent exact convolution found precisely the eleven specified uniqueness indices throughout the checked range.",
+  "source_digest": "a88d9b6cf6240b5582895e2235f32900ceb3cbec1493cbdbffaca3667291d470",
+  "target_id": "proposition"
+}
